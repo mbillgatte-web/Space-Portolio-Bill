@@ -15,7 +15,7 @@ const HeroContent = () => {
     <motion.div
       initial="hidden"
       animate="visible"
-      className="flex flex-row items-center justify-center px-20 mt-40 w-full z-[20]"
+      className="flex flex-col lg:flex-row items-center justify-center px-6 sm:px-10 lg:px-20 mt-40 w-full z-[20]"
     >
       <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
         <motion.div
@@ -24,42 +24,54 @@ const HeroContent = () => {
         >
           <SparklesIcon className="text-[#b49bff] mr-[10px] h-5 w-5" />
           <h1 className="Welcome-text text-[13px]">
-            Fullstack Developer Portfolio
+            Étudiant en Génie Logiciel • Freelance mondial
           </h1>
         </motion.div>
 
         <motion.div
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-6xl font-bold text-white max-w-[600px] w-auto h-auto"
+          className="flex flex-col gap-6 mt-6 text-4xl md:text-6xl font-bold text-white max-w-[700px] w-auto h-auto"
         >
           <span>
-            Providing
+            Je crée des
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
               {" "}
-              the best{" "}
+              solutions IA et automatisées
             </span>
-            project exprience
+            pour des projets concrets
           </span>
         </motion.div>
 
         <motion.p
           variants={slideInFromLeft(0.8)}
-          className="text-lg text-gray-400 my-5 max-w-[600px]"
+          className="text-lg text-gray-400 my-5 max-w-[650px]"
         >
-          I&apos;m a Full Stack Software Engineer with experience in Website,
-          Mobile, and Software development. Check out my projects and skills.
+          Développeur full-stack passionné par l’automatisation n8n, les agents IA,
+          les APIs et les applications web modernes. J’aide les entreprises à gagner
+autonomie, rapidité et qualité.
         </motion.p>
-        <motion.a
+        <motion.div
           variants={slideInFromLeft(1)}
-          className="py-2 button-primary text-center text-white cursor-pointer rounded-lg max-w-[200px]"
+          className="flex flex-wrap gap-4"
         >
-          Learn More!
-        </motion.a>
+          <a
+            href="#projects"
+            className="py-3 px-5 button-primary text-center text-white cursor-pointer rounded-lg max-w-[220px]"
+          >
+            Voir mes projets
+          </a>
+          <a
+            href="mailto:mbillgatte@gmail.com"
+            className="py-3 px-5 border border-[#7042f861] text-center text-gray-200 cursor-pointer rounded-lg max-w-[220px]"
+          >
+            Me contacter
+          </a>
+        </motion.div>
       </div>
 
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center"
+        className="w-full h-full flex justify-center items-center mt-10 lg:mt-0"
       >
         <Image
           src="/mainIconsdark.svg"

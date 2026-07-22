@@ -8,8 +8,9 @@ import Footer from "@/components/main/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Space Portfolio",
-  description: "This is my portfolio",
+  title: "Bill-Gatte Mbeppa — Automatisation & IA | Portfolio",
+  description:
+    "Portfolio de MBEPPA KENGNE Bill-Gatte, étudiant en Génie Logiciel spécialisé en automatisation n8n, IA et développement full-stack. Freelance disponible mondialement.",
 };
 
 export default function RootLayout({
@@ -18,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body
         className={`${inter.className} bg-[#030014] overflow-y-scroll overflow-x-hidden`}
       >
