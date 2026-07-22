@@ -15,9 +15,9 @@ const HeroContent = () => {
     <motion.div
       initial="hidden"
       animate="visible"
-      className="flex flex-col lg:flex-row items-center justify-center px-6 sm:px-10 lg:px-20 mt-40 w-full z-[20]"
+      className="flex flex-col lg:flex-row items-center justify-center px-4 sm:px-8 lg:px-20 mt-24 sm:mt-32 lg:mt-40 w-full z-[20]"
     >
-      <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
+      <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-center lg:text-start items-center lg:items-start">
         <motion.div
           variants={slideInFromTop}
           className="Welcome-box py-[8px] px-[7px] border border-[#7042f88b] opacity-[0.9]"
@@ -30,7 +30,7 @@ const HeroContent = () => {
 
         <motion.div
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-4xl md:text-6xl font-bold text-white max-w-[700px] w-auto h-auto"
+          className="flex flex-col gap-6 mt-6 text-3xl sm:text-4xl md:text-6xl font-bold text-white max-w-[700px] w-full h-auto"
         >
           <span>
             Je crée des
@@ -44,7 +44,7 @@ const HeroContent = () => {
 
         <motion.p
           variants={slideInFromLeft(0.8)}
-          className="text-lg text-gray-400 my-5 max-w-[650px]"
+          className="text-base sm:text-lg text-gray-400 my-5 max-w-[650px]"
         >
           Développeur full-stack passionné par l’automatisation n8n, les agents IA,
           les APIs et les applications web modernes. J’aide les entreprises à gagner
@@ -52,17 +52,17 @@ autonomie, rapidité et qualité.
         </motion.p>
         <motion.div
           variants={slideInFromLeft(1)}
-          className="flex flex-wrap gap-4"
+          className="flex flex-col sm:flex-row flex-wrap gap-4 w-full justify-center lg:justify-start"
         >
           <a
             href="#projects"
-            className="py-3 px-5 button-primary text-center text-white cursor-pointer rounded-lg max-w-[220px]"
+            className="py-3 px-5 button-primary text-center text-white cursor-pointer rounded-lg w-full sm:w-auto"
           >
             Voir mes projets
           </a>
           <a
             href="mailto:mbillgatte@gmail.com"
-            className="py-3 px-5 border border-[#7042f861] text-center text-gray-200 cursor-pointer rounded-lg max-w-[220px]"
+            className="py-3 px-5 border border-[#7042f861] text-center text-gray-200 cursor-pointer rounded-lg w-full sm:w-auto"
           >
             Me contacter
           </a>
@@ -78,6 +78,7 @@ autonomie, rapidité et qualité.
           alt="work icons"
           height={650}
           width={650}
+          className="w-full max-w-[320px] sm:max-w-[480px] h-auto"
         />
       </motion.div>
     </motion.div>
